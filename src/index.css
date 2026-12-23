@@ -1,0 +1,168 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-cream: #F0EFE0;
+  --color-cyan-light: #83D7EA;
+  --color-blue-medium: #4688BD;
+  --color-blue-deep: #304B8E;
+
+  --font-display: "IBM Plex Sans Arabic", "Bricolage Grotesque", system-ui, sans-serif;
+  --font-logo: "Aref Ruqaa", "IBM Plex Sans Arabic", serif;
+  --font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F0EFE0;
+    color: #304B8E;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  html.dark {
+    background-color: #0B1226;
+    color: #F0EFE0;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .font-logo {
+    font-family: var(--font-logo);
+  }
+
+  .brand-wordmark {
+    color: #304B8E;
+    -webkit-text-stroke: 0.55px rgba(70, 136, 189, 0.55);
+    text-shadow:
+      0 1px 0 rgba(240, 239, 224, 0.8),
+      0 4px 14px rgba(70, 136, 189, 0.25);
+  }
+
+  .dark .brand-wordmark {
+    background-image: linear-gradient(125deg, #F0EFE0 10%, #83D7EA 58%, #4688BD 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-stroke: 0.55px rgba(131, 215, 234, 0.65);
+    filter:
+      drop-shadow(0 0 8px rgba(131, 215, 234, 0.42))
+      drop-shadow(0 2px 10px rgba(70, 136, 189, 0.35));
+  }
+
+  :focus-visible {
+    outline: 2px solid #4688BD;
+    outline-offset: 3px;
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 34s linear infinite;
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(5deg);
+  }
+}
+
+@keyframes float-reverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, 14px, 0) rotate(-6deg);
+  }
+}
+
+@keyframes glow-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.42;
+  }
+  50% {
+    transform: translate3d(24px, -18px, 0) scale(1.08);
+    opacity: 0.65;
+  }
+}
+
+@keyframes glow-drift-alt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.34;
+  }
+  50% {
+    transform: translate3d(-22px, 20px, 0) scale(1.1);
+    opacity: 0.56;
+  }
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(70, 136, 189, 0.2) 1.25px, transparent 1.25px);
+  background-size: 34px 34px;
+}
+
+.dark .bg-dot-grid {
+  background-image: radial-gradient(rgba(131, 215, 234, 0.16) 1.25px, transparent 1.25px);
+  background-size: 34px 34px;
+}
+
+.animate-float-slow {
+  animation: float-slow 8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-float-slower {
+  animation: float-slow 11s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 9.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-glow-drift {
+  animation: glow-drift 13s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-glow-drift-alt {
+  animation: glow-drift-alt 15s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-float-slow,
+  .animate-float-slower,
+  .animate-float-reverse,
+  .animate-glow-drift,
+  .animate-glow-drift-alt {
+    animation: none;
+  }
+}
