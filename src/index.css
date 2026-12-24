@@ -118,38 +118,33 @@
 }
 
 .bg-dot-grid {
-  background-image: radial-gradient(rgba(70, 136, 189, 0.2) 1.25px, transparent 1.25px);
-  background-size: 34px 34px;
+  background-image: radial-gradient(rgba(70, 136, 189, 0.16) 1.15px, transparent 1.15px);
+  background-size: 36px 36px;
 }
 
 .dark .bg-dot-grid {
-  background-image: radial-gradient(rgba(131, 215, 234, 0.16) 1.25px, transparent 1.25px);
-  background-size: 34px 34px;
+  background-image: radial-gradient(rgba(131, 215, 234, 0.13) 1.15px, transparent 1.15px);
+  background-size: 36px 36px;
 }
 
 .animate-float-slow {
   animation: float-slow 8s ease-in-out infinite;
-  will-change: transform;
 }
 
 .animate-float-slower {
   animation: float-slow 11s ease-in-out infinite;
-  will-change: transform;
 }
 
 .animate-float-reverse {
   animation: float-reverse 9.5s ease-in-out infinite;
-  will-change: transform;
 }
 
 .animate-glow-drift {
-  animation: glow-drift 13s ease-in-out infinite;
-  will-change: transform, opacity;
+  animation: glow-drift 12s ease-in-out infinite;
 }
 
 .animate-glow-drift-alt {
-  animation: glow-drift-alt 15s ease-in-out infinite;
-  will-change: transform, opacity;
+  animation: glow-drift-alt 14s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -57,12 +57,12 @@ function AnimatedServiceCard({
       whileHover={{ y: -8 }}
       onMouseMove={handleMouseMove}
       onMouseLeave={() => setSpot((prev) => ({ ...prev, active: false }))}
-      className="group relative rounded-2xl border border-[#304B8E]/15 dark:border-[#83D7EA]/18 bg-[#F0EFE0]/90 dark:bg-[#121D3A]/88 backdrop-blur-sm p-7 sm:p-9 min-h-[280px] overflow-hidden flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:border-[#4688BD]/75 dark:hover:border-[#83D7EA]/60 hover:shadow-[0_24px_48px_-22px_rgba(48,75,142,0.34)] dark:hover:shadow-[0_24px_56px_-22px_rgba(0,0,0,0.75)]"
+      className="group relative rounded-2xl border border-[#304B8E]/15 dark:border-[#83D7EA]/18 bg-[#F0EFE0] md:bg-[#F0EFE0]/92 dark:bg-[#121D3A] md:dark:bg-[#121D3A]/90 md:backdrop-blur-sm p-6 sm:p-9 min-h-[260px] overflow-hidden flex flex-col justify-between transition-[border-color,box-shadow] duration-300 hover:border-[#4688BD]/75 dark:hover:border-[#83D7EA]/60 hover:shadow-[0_24px_48px_-22px_rgba(48,75,142,0.34)] dark:hover:shadow-[0_24px_56px_-22px_rgba(0,0,0,0.75)]"
     >
-      {/* Subtle cursor-following cyan glow */}
+      {/* Subtle cursor-following cyan glow (desktop pointers only) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 transition-opacity duration-300"
+        className="pointer-events-none hidden md:block absolute inset-0 transition-opacity duration-300"
         style={{
           opacity: spot.active ? 1 : 0,
           background: `radial-gradient(280px circle at ${spot.x}% ${spot.y}%, rgba(131,215,234,0.22), transparent 70%)`,

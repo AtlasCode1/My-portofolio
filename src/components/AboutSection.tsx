@@ -50,7 +50,7 @@ export function AboutSection() {
                   ease: EASE_TIMELINE,
                 }}
                 whileHover={{ y: -6 }}
-                className="group relative rounded-2xl border border-[#304B8E]/15 dark:border-[#83D7EA]/18 bg-[#F0EFE0]/90 dark:bg-[#121D3A]/88 backdrop-blur-sm p-7 sm:p-9 min-h-[240px] overflow-hidden transition-[border-color,background-color,box-shadow] duration-300 hover:border-[#4688BD]/70 dark:hover:border-[#83D7EA]/60 hover:bg-[#83D7EA]/14 dark:hover:bg-[#17264D] hover:shadow-[0_20px_42px_-24px_rgba(48,75,142,0.32)] dark:hover:shadow-[0_22px_50px_-24px_rgba(0,0,0,0.75)] flex flex-col justify-between gap-6"
+                className="group relative rounded-2xl border border-[#304B8E]/15 dark:border-[#83D7EA]/18 bg-[#F0EFE0] md:bg-[#F0EFE0]/92 dark:bg-[#121D3A] md:dark:bg-[#121D3A]/90 md:backdrop-blur-sm p-6 sm:p-9 min-h-[220px] sm:min-h-[240px] overflow-hidden transition-[border-color,background-color,box-shadow] duration-300 hover:border-[#4688BD]/70 dark:hover:border-[#83D7EA]/60 hover:bg-[#83D7EA]/14 dark:hover:bg-[#17264D] hover:shadow-[0_20px_42px_-24px_rgba(48,75,142,0.32)] dark:hover:shadow-[0_22px_50px_-24px_rgba(0,0,0,0.75)] flex flex-col justify-between gap-6"
               >
                 <div
                   aria-hidden="true"

@@ -184,7 +184,7 @@ export function VideoPortfolioCarousel({
                   poster={activeItem.poster}
                   muted={isMuted}
                   playsInline
-                  preload="auto"
+                  preload="metadata"
                   onClick={togglePlay}
                   onError={() => {
                     setVideoError(true);

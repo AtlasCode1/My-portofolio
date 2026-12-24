@@ -153,7 +153,7 @@ export function ContactSection({ prefilledSubject }: ContactSectionProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 dir="ltr"
-                className="font-display font-bold text-[clamp(1.75rem,3vw,2.4rem)] text-[#F0EFE0] hover:text-[#83D7EA] transition-colors tracking-tight tabular-nums whitespace-nowrap block text-right"
+                className="font-display font-bold text-[clamp(1.5rem,3vw,2.4rem)] text-[#F0EFE0] hover:text-[#83D7EA] transition-colors tracking-tight tabular-nums whitespace-nowrap block text-right"
               >
                 {CONTACT_INFO.whatsappNumber}
               </a>
@@ -202,7 +202,7 @@ export function ContactSection({ prefilledSubject }: ContactSectionProps) {
             transition={{ duration: 0.5, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-7 flex"
           >
-            <div className="w-full rounded-3xl border border-[#304B8E]/16 dark:border-[#83D7EA]/20 bg-[#F0EFE0]/90 dark:bg-[#121D3A]/90 backdrop-blur-sm p-6 sm:p-9 shadow-[0_18px_44px_-28px_rgba(48,75,142,0.3)] dark:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.72)] overflow-hidden flex flex-col justify-center">
+            <div className="w-full rounded-3xl border border-[#304B8E]/16 dark:border-[#83D7EA]/20 bg-[#F0EFE0] md:bg-[#F0EFE0]/92 dark:bg-[#121D3A] md:dark:bg-[#121D3A]/90 md:backdrop-blur-sm p-6 sm:p-9 shadow-[0_18px_44px_-28px_rgba(48,75,142,0.3)] dark:shadow-[0_24px_60px_-24px_rgba(0,0,0,0.72)] overflow-hidden flex flex-col justify-center">
               <AnimatePresence mode="wait">
                 {!preparedSubmission ? (
                   <motion.form

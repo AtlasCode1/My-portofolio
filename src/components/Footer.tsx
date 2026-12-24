@@ -9,7 +9,7 @@ export function Footer({ onNavigateSection }: FooterProps) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-[#304B8E]/15 dark:border-[#83D7EA]/15 bg-[#F0EFE0]/90 dark:bg-[#080D1C]/90 backdrop-blur-sm py-10 transition-colors duration-300">
+    <footer className="border-t border-[#304B8E]/15 dark:border-[#83D7EA]/15 bg-[#F0EFE0] dark:bg-[#080D1C] pt-10 pb-24 sm:py-10 transition-colors duration-300">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
         <div className="flex flex-col items-start gap-1.5">
           <BrandLogo size="sm" />

@@ -84,8 +84,8 @@ export function Navbar({
     <header
       className={`sticky top-0 z-50 transition-colors duration-300 ${
         scrolled
-          ? 'bg-[#F0EFE0]/92 dark:bg-[#0B1226]/90 backdrop-blur-md border-b border-[#304B8E]/12 dark:border-[#83D7EA]/15'
-          : 'bg-[#F0EFE0]/85 dark:bg-[#0B1226]/80 backdrop-blur-sm border-b border-transparent'
+          ? 'bg-[#F0EFE0] md:bg-[#F0EFE0]/92 dark:bg-[#0B1226] md:dark:bg-[#0B1226]/90 md:backdrop-blur-md border-b border-[#304B8E]/12 dark:border-[#83D7EA]/15'
+          : 'bg-[#F0EFE0] md:bg-[#F0EFE0]/85 dark:bg-[#0B1226] md:dark:bg-[#0B1226]/80 md:backdrop-blur-sm border-b border-transparent'
       }`}
     >
       <motion.div

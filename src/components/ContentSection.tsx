@@ -69,51 +69,56 @@ export function ContentSection() {
       id="content"
       className="relative py-16 sm:py-22 lg:py-24 bg-[#304B8E] dark:bg-[#16254C] border-y border-transparent dark:border-[#83D7EA]/15 text-[#F0EFE0] overflow-hidden transition-colors duration-300"
     >
-      {/* Subtle ambient glow & floating icons inside the dark proof band */}
+      {/* Lightweight dot texture + animated zero-blur radial glows */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-[0.14]"
         style={{
           backgroundImage:
-            'radial-gradient(rgba(131,215,234,0.45) 1.25px, transparent 1.25px)',
-          backgroundSize: '30px 30px',
+            'radial-gradient(rgba(131,215,234,0.45) 1.15px, transparent 1.15px)',
+          backgroundSize: '32px 32px',
         }}
       />
-      <motion.div
+      <div
         aria-hidden="true"
-        animate={{ opacity: [0.12, 0.22, 0.12], scale: [1, 1.08, 1] }}
-        transition={{ duration: 6.5, repeat: Infinity, ease: 'easeInOut' }}
-        className="pointer-events-none absolute -top-24 -left-24 w-80 h-80 rounded-full bg-[#83D7EA]/22 blur-3xl"
-      />
-      <motion.div
-        aria-hidden="true"
-        animate={{ opacity: [0.08, 0.16, 0.08], scale: [1, 1.1, 1] }}
-        transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
-        className="pointer-events-none absolute -bottom-24 right-10 w-80 h-80 rounded-full bg-[#4688BD]/30 blur-3xl"
+        className="pointer-events-none absolute -top-20 -left-20 w-[340px] h-[340px] rounded-full animate-glow-drift"
+        style={{
+          background:
+            'radial-gradient(circle, rgba(131,215,234,0.24) 0%, rgba(131,215,234,0) 72%)',
+        }}
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none hidden sm:flex absolute top-8 right-8 w-11 h-11 rounded-2xl bg-[#83D7EA]/10 border border-[#83D7EA]/22 text-[#83D7EA]/40 items-center justify-center animate-float-slow rotate-12"
+        className="pointer-events-none absolute -bottom-24 right-4 w-[360px] h-[360px] rounded-full animate-glow-drift-alt"
+        style={{
+          background:
+            'radial-gradient(circle, rgba(70,136,189,0.34) 0%, rgba(70,136,189,0) 72%)',
+        }}
+      />
+      {/* Corner floating icons positioned safely at outer edges */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none flex absolute top-3 right-3 sm:top-7 sm:right-6 w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-[#83D7EA]/10 border border-[#83D7EA]/22 text-[#83D7EA]/40 items-center justify-center animate-float-slow rotate-12"
       >
-        <Play className="w-5 h-5" />
+        <Play className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
       </div>
       <div
         aria-hidden="true"
-        className="pointer-events-none hidden sm:flex absolute bottom-8 left-10 w-12 h-12 rounded-2xl bg-[#83D7EA]/10 border border-[#83D7EA]/22 text-[#83D7EA]/35 items-center justify-center animate-float-reverse -rotate-12"
+        className="pointer-events-none flex absolute bottom-3 left-3 sm:bottom-7 sm:left-6 w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-[#83D7EA]/10 border border-[#83D7EA]/22 text-[#83D7EA]/35 items-center justify-center animate-float-reverse -rotate-12"
       >
-        <Film className="w-5 h-5" />
+        <Film className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
       </div>
       <div
         aria-hidden="true"
-        className="pointer-events-none hidden lg:flex absolute top-10 left-1/3 w-10 h-10 rounded-xl text-[#83D7EA]/22 items-center justify-center animate-float-slower rotate-6"
+        className="pointer-events-none hidden xl:flex absolute top-8 left-5 w-10 h-10 rounded-xl text-[#83D7EA]/25 items-center justify-center animate-float-slower rotate-6"
       >
-        <AudioLines className="w-6 h-6" />
+        <AudioLines className="w-5 h-5" />
       </div>
       <div
         aria-hidden="true"
-        className="pointer-events-none hidden lg:flex absolute bottom-9 right-1/3 w-10 h-10 rounded-xl text-[#83D7EA]/22 items-center justify-center animate-float-slow -rotate-6"
+        className="pointer-events-none hidden xl:flex absolute bottom-8 right-5 w-10 h-10 rounded-xl text-[#83D7EA]/25 items-center justify-center animate-float-slow -rotate-6"
       >
-        <Scissors className="w-5 h-5" />
+        <Scissors className="w-4 h-4" />
       </div>
 
       <div className="relative max-w-[1200px] mx-auto px-5 sm:px-8">

@@ -68,7 +68,7 @@ export function ProjectsSection() {
             whileInView={{ opacity: 1, y: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.55, ease: EASE_TIMELINE }}
-            className="rounded-3xl border border-[#304B8E]/16 dark:border-[#83D7EA]/22 bg-[#F0EFE0]/92 dark:bg-[#121D3A]/92 backdrop-blur-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-[0_24px_56px_-28px_rgba(48,75,142,0.36)] dark:shadow-[0_28px_72px_-26px_rgba(0,0,0,0.8)]"
+            className="rounded-3xl border border-[#304B8E]/16 dark:border-[#83D7EA]/22 bg-[#F0EFE0] md:bg-[#F0EFE0]/94 dark:bg-[#121D3A] md:dark:bg-[#121D3A]/92 md:backdrop-blur-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-[0_20px_48px_-28px_rgba(48,75,142,0.34)] dark:shadow-[0_24px_60px_-26px_rgba(0,0,0,0.72)]"
           >
             <div className="lg:col-span-8 border-b lg:border-b-0 lg:border-l border-[#304B8E]/12 dark:border-[#83D7EA]/15 overflow-hidden">
               <VideoPortfolioCarousel
